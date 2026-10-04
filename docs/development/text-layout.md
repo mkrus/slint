@@ -168,6 +168,13 @@ An interpolated `@markdown` argument keeps its text and spans, but not its quote
 Renderers without parley show each level as a `> ` prefix; see `get_raw_text` in `internal/core/styled_text.rs`.
 A copied selection includes these prefixes, but selection offsets never fall inside one.
 
+### Base Style
+
+`RichTextStyle` is the value of a `StyledText` element's `default-style` property.
+Unlike a span's `Style`, it applies to the whole element.
+`StyledTextItem` reports its `line-height-factor` through `RenderString::line_height_factor()`, like `Text`.
+See `RichTextStyle` in `internal/common/builtin_structs.rs`.
+
 ## Legacy Software Text Layout
 
 This implementation remains active for software bitmap fonts and for vector fonts when Parley is explicitly disabled.
