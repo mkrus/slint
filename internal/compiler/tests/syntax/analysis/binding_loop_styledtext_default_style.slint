@@ -14,6 +14,6 @@ export component HeightDependentStyle inherits Window {
     StyledText {
         text: @markdown("One");
         default-style: { line-height-factor: self.height / 100px };
-//                     >                                          <error{The binding for the property 'default-style' is part of a binding loop (StyledText.default-style -> StyledText.preferred-height -> StyledText.height -> StyledText.default-style)}
+//                     >                                          <error{The binding for the property 'default-style' is part of a binding loop (StyledText.preferred-height -> StyledText.height -> StyledText.default-style -> StyledText -> StyledText.preferred-height)↵Compute 'default-style' without depending on a size or a position the layout produces}
     }
 }
